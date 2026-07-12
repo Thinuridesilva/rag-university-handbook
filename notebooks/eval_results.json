@@ -1,0 +1,429 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "question": "What is the minimum requirement to be eligible for university admission?",
+      "type": "factual",
+      "expected_sections": [
+        "1.2"
+      ],
+      "retrieved_sections": [
+        "1.2",
+        "intro",
+        "6.2"
+      ],
+      "reference_answer": "At least S grades in all three approved subjects in one sitting, within a maximum of three attempts, plus a minimum mark of 30% for the Common General Paper.",
+      "generated_answer": "The minimum requirements for university admission are: \n(a) At least 'S' grades in all three approved subjects in one sitting, within a maximum of three attempts, and \n(b) A minimum mark of 30% for the Common General Paper. (Section 1.2)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 2,
+      "question": "How is the Z-score calculated?",
+      "type": "factual",
+      "expected_sections": [
+        "1.3"
+      ],
+      "retrieved_sections": [
+        "1.3",
+        "3.2",
+        "1.2"
+      ],
+      "reference_answer": "Calculated by the Department of Examinations based on the candidate's raw marks, the mean performance in that subject that year, and the standard deviation of that subject that year.",
+      "generated_answer": "The Z-score is calculated by the Department of Examinations based on three factors: \ni. 'Raw marks' of students for the given subject for the given year\nii. Mean of the performance of that subject for the given year\niii. Standard deviation of that subject for the given year. (Section 1.3)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 3,
+      "question": "Who certifies a school candidate's district of study for admission purposes?",
+      "type": "factual",
+      "expected_sections": [
+        "1.5"
+      ],
+      "retrieved_sections": [
+        "1.5",
+        "1.1",
+        "4.5"
+      ],
+      "reference_answer": "The Head of the school where the candidate is currently studying certifies the accuracy of the enrollment information for school candidates.",
+      "generated_answer": "The Head of the school in which the candidate is currently studying certifies the accuracy of the information provided by the school candidate in his/her application form on the basis of school records (Section 1.5).",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 4,
+      "question": "Can a student who withdraws from a free state degree program get another chance at admission the same year?",
+      "type": "factual",
+      "expected_sections": [
+        "1.6"
+      ],
+      "retrieved_sections": [
+        "1.6",
+        "4.3",
+        "4.7"
+      ],
+      "reference_answer": "No - withdrawal or non-reporting causes loss of opportunity, since the free state-sponsored opportunity is given only once.",
+      "generated_answer": "No, according to Section 1.6, a student who withdraws from a free state sponsored course of study or does not report after getting registered to a degree program will lose their opportunity for university admission for that year, as this would deprive another student of the opportunity to be admitted.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 5,
+      "question": "Who is ineligible for admission to a State University?",
+      "type": "factual",
+      "expected_sections": [
+        "1.7"
+      ],
+      "retrieved_sections": [
+        "1.7",
+        "1.6",
+        "intro"
+      ],
+      "reference_answer": "Section 1.7 lists specific categories of ineligible candidates under the Universities Act No. 16 of 1978 (as amended).",
+      "generated_answer": "According to Section 1.7, the following categories of students are ineligible for admission to a State University: \n1. Students who sat the G.C.E. (Advanced Level) Examination on more than three occasions.\n2. Students who were/are registered as internal students to follow a course of study in a State University/ Higher Educational Institute.\n3. Students who were/are registered under free education as internal students to follow a first degree course in a State University/Institute established under any other Act of Parliament in Sri Lanka.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 6,
+      "question": "How long after the application closing date can a candidate change their Uni-Code preference order?",
+      "type": "factual",
+      "expected_sections": [
+        "3.3"
+      ],
+      "retrieved_sections": [
+        "3.3",
+        "3.1",
+        "3.2"
+      ],
+      "reference_answer": "Within two weeks of the closing date of applications, followed by sending a signed printed copy by registered post within the same two-week window.",
+      "generated_answer": "A candidate can change their Uni-Code preference order within 2 weeks of the closing date of applications. (Section 3.3)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 7,
+      "question": "Who is allowed to make an appeal regarding university admission selection?",
+      "type": "factual",
+      "expected_sections": [
+        "4.4"
+      ],
+      "retrieved_sections": [
+        "4.4",
+        "4.5",
+        "4.7"
+      ],
+      "reference_answer": "Applicants who fall within the declared minimum Z-score for a course but were not selected, subject to other provisions in the handbook, among other categories listed in the section.",
+      "generated_answer": "According to Section 4.4, appeals will be entertained from the following applicants: \n(a) those who fall within the declared minimum Z-Score for selection but were not selected, \n(b) those who were selected for a course but think they qualify for another course, \n(c) those who request a change of course to a lower-preferred option.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 8,
+      "question": "What must a student do if they want to postpone their university admission?",
+      "type": "factual",
+      "expected_sections": [
+        "4.6"
+      ],
+      "retrieved_sections": [
+        "4.6",
+        "4.7",
+        "1.8"
+      ],
+      "reference_answer": "They must first register at the UGC for the course they were selected to, then apply to the Registrar of the relevant university stating their reasons, and postponement is granted only if the university is satisfied with those reasons.",
+      "generated_answer": "According to Section 4.6, if a student wants to postpone their university admission, they must register at the UGC for the course of study and make an application to the Registrar of the respective university, indicating the specific grounds on which the postponement is sought, before the commencement of the academic year. The maximum period for which such postponement is given will be one academic year.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 9,
+      "question": "What system did the UGC use to admit blind students in 2025?",
+      "type": "factual",
+      "expected_sections": [
+        "6.1"
+      ],
+      "retrieved_sections": [
+        "6.1",
+        "intro",
+        "6.2"
+      ],
+      "reference_answer": "Blind students who sat the G.C.E. (Advanced Level) exam in 2025 using the Braille system are eligible for specific courses with reserved places.",
+      "generated_answer": "The UGC used the Braille system to admit blind students who sat the G.C.E. (Advanced Level) Examination in 2025 (Section 6.1).",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 10,
+      "question": "Which universities offer special admission quotas for sports excellence?",
+      "type": "factual",
+      "expected_sections": [
+        "6.3"
+      ],
+      "retrieved_sections": [
+        "6.3",
+        "6.2",
+        "6.7"
+      ],
+      "reference_answer": "Sabaragamuwa University of Sri Lanka, University of Sri Jayewardenepura, University of Kelaniya, and University of Jaffna offer special quotas tied to specific sports/physical education courses of study.",
+      "generated_answer": "According to Section 6.3, the universities that offer special admission quotas for sports excellence are: \n1. Sabaragamuwa University of Sri Lanka (for Sports Science & Management and Physical Education)\n2. University of Sri Jayewardenepura (for Sports Science & Management)\n3. University of Kelaniya (for Sports Science)\n4. University of Jaffna (for Physical Education)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 11,
+      "question": "Can teachers apply for university admission under a special category?",
+      "type": "factual",
+      "expected_sections": [
+        "6.6"
+      ],
+      "retrieved_sections": [
+        "6.6",
+        "6.7",
+        "6.2"
+      ],
+      "reference_answer": "Yes - the UGC may admit a limited number of teachers meeting specific exam qualifications (e.g. passed the General Arts Qualifying Examination with English) to certain courses each year.",
+      "generated_answer": "Yes, teachers can apply for university admission under a special category. (Section 6.6 - Admission of Teachers)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 12,
+      "question": "What is the All Island Merit basis used for in admissions?",
+      "type": "factual",
+      "expected_sections": [
+        "1.1"
+      ],
+      "retrieved_sections": [
+        "1.1",
+        "3.2",
+        "6.5"
+      ],
+      "reference_answer": "It's the main selection criterion for students seeking admission to certain Arts courses, where district basis is not used and all students compete equally.",
+      "generated_answer": "The All Island Merit basis is used for selection of students for Arts courses mentioned in 1 to 10 of Section 2.1 (1), where all students compete on an equal basis for placements. (Section 1.1)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 13,
+      "question": "Can I bring my own laptop to the exam hall?",
+      "type": "trick",
+      "expected_sections": [],
+      "retrieved_sections": [
+        "4.5",
+        "4.1",
+        "4.3"
+      ],
+      "reference_answer": "Not covered in the handbook - this is a trick question with no relevant section.",
+      "generated_answer": "I don't have information on that in the handbook.",
+      "skipped_llm_call": false,
+      "retrieval_hit": null
+    },
+    {
+      "id": 14,
+      "question": "What is the weather forecast for Colombo tomorrow?",
+      "type": "trick",
+      "expected_sections": [],
+      "retrieved_sections": [
+        "6.5",
+        "6.3",
+        "4.8"
+      ],
+      "reference_answer": "Completely unrelated to the handbook - should be refused immediately, ideally without even calling the LLM (should be caught by the distance threshold).",
+      "generated_answer": "I don't have information on that in the handbook.",
+      "skipped_llm_call": true,
+      "retrieval_hit": null
+    },
+    {
+      "id": 15,
+      "question": "How much does it cost to buy a printed copy of this handbook?",
+      "type": "trick",
+      "expected_sections": [],
+      "retrieved_sections": [
+        "intro",
+        "4.1",
+        "1.8"
+      ],
+      "reference_answer": "Not covered in the handbook content we extracted - trick question.",
+      "generated_answer": "I don't have information on that in the handbook.",
+      "skipped_llm_call": false,
+      "retrieval_hit": null
+    },
+    {
+      "id": 16,
+      "question": "If a student doesn't meet the minimum requirements in 1.2, are they still eligible to appeal a rejection under 1.7's ineligibility rules?",
+      "type": "multi_hop",
+      "expected_sections": [
+        "1.2",
+        "1.7"
+      ],
+      "retrieved_sections": [
+        "1.2",
+        "4.4",
+        "6.2"
+      ],
+      "reference_answer": "This requires connecting two sections: 1.2 sets baseline eligibility requirements, and 1.7 covers ineligibility categories - a multi-hop question to see if retrieval pulls both relevant chunks together.",
+      "generated_answer": "I don't have information on Section 1.7 in the handbook. The provided passages only include Sections 1.2, 4.4, and 6.2.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 17,
+      "question": "What is the Uni-Codes system used for?",
+      "type": "factual",
+      "expected_sections": [
+        "3.1"
+      ],
+      "retrieved_sections": [
+        "3.1",
+        "3.2",
+        "intro"
+      ],
+      "reference_answer": "It's the coding system candidates use to indicate their course-of-study preferences when applying for university admission.",
+      "generated_answer": "The Uni-Codes system is used for indicating the order of preference for courses of study at universities. (Section 3.1)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 18,
+      "question": "What is the general application procedure for university admission?",
+      "type": "factual",
+      "expected_sections": [
+        "4.1"
+      ],
+      "retrieved_sections": [
+        "4.1",
+        "4.4",
+        "4.8"
+      ],
+      "reference_answer": "Section 4.1 describes the application procedure candidates follow, including the online application process referenced elsewhere in the handbook.",
+      "generated_answer": "The general application procedure for university admission is as follows: \nApplications must be submitted online, and the printed online application form must be sent by registered post along with relevant documents to the UGC before the due date. \n(Section 4.1)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 19,
+      "question": "How can a candidate cancel their university admission application?",
+      "type": "factual",
+      "expected_sections": [
+        "4.7"
+      ],
+      "retrieved_sections": [
+        "4.7",
+        "4.4",
+        "1.8"
+      ],
+      "reference_answer": "Section 4.7 outlines the procedure for cancelling either the application or an existing admission.",
+      "generated_answer": "To cancel their university admissions application, a candidate must notify the University Grants Commission via the email address cancelreq@ugc.ac.lk. The University Grants Commission will then provide instructions on how to proceed with the cancellation via email. (Section 4.7)",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    },
+    {
+      "id": 20,
+      "question": "What steps has the UGC taken to reduce delays in student admission?",
+      "type": "factual",
+      "expected_sections": [
+        "1.8"
+      ],
+      "retrieved_sections": [
+        "1.8",
+        "4.1",
+        "intro"
+      ],
+      "reference_answer": "Section 1.8 lists measures such as calling for applications promptly barring uncontrollable circumstances like court cases.",
+      "generated_answer": "According to Section 1.8, the UGC has taken the following steps to reduce delays in student admission:\n1. Calling for applications as soon as possible.\n2. Making online application compulsory to reduce time lost for processing paper applications.\n3. Providing clear guidance for online submission of applications (found in Section 5).\n4. Offering free assistance for online application at Regional and Study Centers of the Open University of Sri Lanka (OUSL R & SC) or Internet Technology Distance Learning Hub (ITDLH) for those without facilities or confidence to apply online.\n5. Requiring selected students to use the online registration system to register for their course of study once cut off marks are released.",
+      "skipped_llm_call": false,
+      "retrieval_hit": true
+    }
+  ],
+  "retrieval_accuracy": 1.0,
+  "refusal_correctness": "3/3",
+  "faithfulness": [
+    {
+      "id": 1,
+      "question": "What is the minimum requirement to be eligible for university admission?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 2,
+      "question": "How is the Z-score calculated?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 3,
+      "question": "Who certifies a school candidate's district of study for admission purposes?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 4,
+      "question": "Can a student who withdraws from a free state degree program get another chance at admission the same year?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 5,
+      "question": "Who is ineligible for admission to a State University?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 6,
+      "question": "How long after the application closing date can a candidate change their Uni-Code preference order?",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 7,
+      "question": "Who is allowed to make an appeal regarding university admission selection?",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 8,
+      "question": "What must a student do if they want to postpone their university admission?",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 9,
+      "question": "What system did the UGC use to admit blind students in 2025?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 10,
+      "question": "Which universities offer special admission quotas for sports excellence?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 11,
+      "question": "Can teachers apply for university admission under a special category?",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": 12,
+      "question": "What is the All Island Merit basis used for in admissions?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 16,
+      "question": "If a student doesn't meet the minimum requirements in 1.2, are they still eligible to appeal a rejection under 1.7's ineligibility rules?",
+      "verdict": "UNFAITHFUL"
+    },
+    {
+      "id": 17,
+      "question": "What is the Uni-Codes system used for?",
+      "verdict": "FAITHFUL"
+    },
+    {
+      "id": 18,
+      "question": "What is the general application procedure for university admission?",
+      "verdict": "UNFAITHFUL"
+    },
+    {
+      "id": 19,
+      "question": "How can a candidate cancel their university admission application?",
+      "verdict": "UNFAITHFUL"
+    },
+    {
+      "id": 20,
+      "question": "What steps has the UGC taken to reduce delays in student admission?",
+      "verdict": "UNFAITHFUL"
+    }
+  ],
+  "faithfulness_summary": "9/17"
+}
